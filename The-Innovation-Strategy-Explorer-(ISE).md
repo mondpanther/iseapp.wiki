@@ -11,10 +11,11 @@ The Innovation Strategy Explorer (ISE) is an online tool to examine indicators b
 ## Innovation Spillovers 
 
 
-## The Internal and external return to R&D investments 
+## Internal and External Returns to R&D Investments 
 
 
-## The marginal return to R&D investments
+## The Marginal Return to R&D Investments
+
 
 # Examples
 
