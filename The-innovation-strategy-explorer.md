@@ -13,7 +13,7 @@ In the following we discuss the meaning of these indicators and how they might b
 For instance, which countries do have the highest [Revealed Technological Advantage](https://github.com/mondpanther/iseapp/wiki/Revealed-Technological-Advantage) (RTA) in green innovation (that is innovation related to mitigation or adaptation to climate change)?
 
 
-<iframe src="https://mondpanther-iseapp2.share.connect.posit.cloud/" width="80%" height="700" frameborder="0"></iframe>
+<iframe src="https://mondpanther-iseapp2.share.connect.posit.cloud/" width="80%" height="700" frameborder="0" />
 
 
 <img width="600"  alt="image" src="https://github.com/user-attachments/assets/4d1f4b6b-ddbe-4f52-ae73-ebb0ab8e445a" />
