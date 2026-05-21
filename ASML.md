@@ -9,10 +9,10 @@ However, the ranking reverses sharply when looking at knowledge spillovers where
 <img width="2084" alt="image" src="https://github.com/user-attachments/assets/022636ae-a61d-4a6a-bc7c-70e149e1068a" />
 
 
-<img width="800"  alt="image" src="https://github.com/user-attachments/assets/e6dbf316-1954-4164-8ab4-fa4932942cc7" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/e6dbf316-1954-4164-8ab4-fa4932942cc7" />
 
 
-<img width="800" height="1100" alt="image" src="https://github.com/user-attachments/assets/4d3cc6b6-de5a-42a4-818b-d980c740ffa2" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/4d3cc6b6-de5a-42a4-818b-d980c740ffa2" />
 
 
 
