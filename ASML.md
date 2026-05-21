@@ -15,8 +15,16 @@ A more effective revolving door of local engineers and scientist. It's unclear a
 While the direct and indirect citation network of Qualcomm across the globe is much more dense....
 
 
-<img width="500"  alt="image" src="https://github.com/user-attachments/assets/efe1a822-ad91-4a47-82bb-403e500c20b5" />
-<img width="500"  alt="image" src="https://github.com/user-attachments/assets/6d342207-fb0b-4b89-8a08-6a2567f13be8" />
+<table>
+  <tr>
+    <th align="center">Global citation network Qualcomm</th>
+    <th align="center">Global citation network ASML</th>
+  </tr>
+  <tr>
+    <td><img width="500" alt="image" src="https://github.com/user-attachments/assets/efe1a822-ad91-4a47-82bb-403e500c20b5" /></td>
+    <td><img width="500" alt="image" src="https://github.com/user-attachments/assets/6d342207-fb0b-4b89-8a08-6a2567f13be8" /></td>
+  </tr>
+</table>
 
 ....ASML creates more localised spillovers within the Netherlands - although many of these are indirect:
 
