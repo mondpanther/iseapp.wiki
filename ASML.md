@@ -8,6 +8,8 @@ However, the ranking reverses sharply when looking at knowledge spillovers where
 
 <img width="2084" alt="image" src="https://github.com/user-attachments/assets/022636ae-a61d-4a6a-bc7c-70e149e1068a" />
 
+What's behind that? Succesful industrial strategy? Greater Commitment by a local firm to it's local innovation ecosystem?
+
 
 <table>
   <tr>
@@ -19,6 +21,7 @@ However, the ranking reverses sharply when looking at knowledge spillovers where
     <td><img width="500" alt="image" src="https://github.com/user-attachments/assets/4d3cc6b6-de5a-42a4-818b-d980c740ffa2" /></td>
   </tr>
 </table>
+
 
 
 
