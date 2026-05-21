@@ -1,4 +1,4 @@
-Fascinating story about ASML: https://www.worksinprogress.news/p/how-asml-took-over-the-world?utm_source=%2Finbox&utm_medium=reader2
+Fascinating story about ASML in the [Works in Progress Newsletter](https://www.worksinprogress.news/p/how-asml-took-over-the-world?utm_source=%2Finbox&utm_medium=reader2)
 
 ASML innovation also create a lot of knowledge spillovers: $16 million on average. A lot more than the average Dutch patent. However, a lot less than the average Qualcomm innovation that involves Dutch innovators.
 
