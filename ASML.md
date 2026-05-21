@@ -8,13 +8,22 @@ However, the ranking reverses sharply when looking at knowledge spillovers where
 
 <img width="2084" alt="image" src="https://github.com/user-attachments/assets/022636ae-a61d-4a6a-bc7c-70e149e1068a" />
 
-What's behind that? Succesful industrial strategy? Greater Commitment by a local firm to it's local innovation ecosystem?
+What's behind that? Succesful industrial strategy? Greater commitment by a local firm to it's local innovation ecosystem?
+A more effective revolving door of local engineers and scientist. It's unclear at this stage but one can see this from space:
 
+
+While the direct and indirect citation network of Qualcomm across the globe is much more dense....
+
+
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/efe1a822-ad91-4a47-82bb-403e500c20b5" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/6d342207-fb0b-4b89-8a08-6a2567f13be8" />
+
+....ASML creates more localised spillovers within the Netherlands - although many of these are indirect:
 
 <table>
   <tr>
-    <th align="center">Heading for left image</th>
-    <th align="center">Heading for right image</th>
+    <th align="center">Local spillovers ASML</th>
+    <th align="center">Local spillovers Qualcomm</th>
   </tr>
   <tr>
     <td><img width="500" alt="image" src="https://github.com/user-attachments/assets/e6dbf316-1954-4164-8ab4-fa4932942cc7" /></td>
